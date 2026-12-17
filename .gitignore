@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.key
+*.ppt*
+*.potx
+*.pdf
+*.zip
+index.json
+profiles/
+templates/
+.env*
