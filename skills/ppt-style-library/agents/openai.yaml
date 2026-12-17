@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT 风格库"
+  short_description: "从个人模板库学习不同版式，并用指定风格制作可编辑的演示文稿"
+  default_prompt: "使用 $ppt-style-library 扫描风格库，按指定模板制作可编辑的 Keynote 课件。"
